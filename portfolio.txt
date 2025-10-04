@@ -1,0 +1,6 @@
+Stock Portfolio Summary
+-----------------------
+YUM: 4 shares × $56.00 = $224.00
+AAPL: 18 shares × $180.00 = $3240.00
+-----------------------
+Total Investment: $3464.00
